@@ -5,7 +5,7 @@
 // restored.
 
 import bcast from '@windy/broadcast';
-import { layerOrder, map } from '@windy/map';
+import { map } from '@windy/map';
 import metrics from '@windy/metrics';
 import products from '@windy/products';
 import store from '@windy/store';
@@ -54,6 +54,8 @@ export type ForecastState = {
 };
 
 const LAYER_ID = 'alpine-planner-forecast-layer';
+// Windy's layerOrder.MAIN, the bucket of its own weather layer
+const LAYER_BUCKET = 200;
 const HOUR = 3600 * 1000;
 const WINDOW_DEBOUNCE_MS = 150;
 // A replaced source stops asking for step tiles a little later, so the new one has registered the fetches it shares.
@@ -244,7 +246,7 @@ function onFoldChange(change: FoldChange): void {
 function activate(): void {
     state.active = true;
     state.layer = createForecastMapLayer(LAYER_ID);
-    map.addMapLibreOrderedLayerToBucket(state.layer, layerOrder.MAIN);
+    map.addMapLibreOrderedLayerToBucket(state.layer, LAYER_BUCKET);
     setWindyLayerHidden(true);
     setRangeControl(state.mode !== 'instant');
     setInterpolatorOverride(interpolator);

@@ -60,8 +60,6 @@ Windy draws its layers in ordered buckets (`layerOrder`). The values the plugin 
 - **Forecast layer** (`src/features/forecastLayer/controller.ts`): in `MAIN`, the same bucket as Windy's layer, so
   it blends with the base map exactly the same way, and the topographic map covers it from zoom 10.5 as it covers
   Windy's. The terrain mask stays above it.
-- The packaged `@windycom/plugin-devtools` types for `layerOrder` lack `TOPO_MAP` and `ALPHA_CLEAR`, which exist at
-  runtime; `src/features/elevationMask/constants.ts` uses plain numbers.
 
 ### Geometry and tiles
 

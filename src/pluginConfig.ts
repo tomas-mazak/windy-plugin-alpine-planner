@@ -2,7 +2,7 @@ import type { ExternalPluginConfig } from '@windy/interfaces';
 
 const config: ExternalPluginConfig = {
     name: 'windy-plugin-alpine-planner',
-    version: '1.0.0',
+    version: '1.0.1',
     icon: '⛰️',
     title: 'Alpine planner',
     description:

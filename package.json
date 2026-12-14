@@ -1,6 +1,6 @@
 {
     "name": "windy-plugin-alpine-planner",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "private": true,
     "description": "Alpine planner, a Windy plugin: temperature minimum/maximum over a period and at real terrain height, and terrain masks by elevation or freezing level.",
     "keywords": [

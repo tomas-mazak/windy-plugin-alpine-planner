@@ -7,6 +7,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-14
+
+### Fixed
+
+- **Compatibility with Windy 52.0.0:** Hardcode layer order bucket of forecast layer instead of relying on Windy
+  internals.
+
 ## [1.0.0] - 2026-11-10
 
 The first public release.
